@@ -1,0 +1,911 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Digivolution Guide | Digimon Adventure Field Guide</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700&amp;family=Orbitron:wght@600;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/html5reset.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="offpage" href="#maincontent">Skip to main content</a>
+  <header class="site-header">
+    <p class="site-name"><a href="index.html">DigiDestined <span>Field Guide</span></a></p>
+    <nav class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="guide.html" aria-current="page">Digivolution Guide</a></li>
+        <li><a href="timeline.html">Adventure Timeline</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="maincontent">
+    <section class="page-intro">
+      <p class="eyebrow">Digivolution Guide</p>
+      <h1>Eight partners. One Digivice. Every Digivolution!</h1>
+      <p>From a tiny In-Training to a world-saving Mega, pick your partner and watch them grow. Hit any form to see its power, then jump straight to the battle where it first Digivolved.</p>
+    </section>
+
+    <nav class="partner-nav" aria-label="Choose a partner">
+      <ul>
+        <li><button type="button" class="partner-btn crest-courage" data-partner="partner-tai" aria-pressed="true" aria-controls="partner-tai">
+          <img src="images/digimon/agumon.png" alt="">
+          <span class="partner-text"><span class="digimon-name">Agumon</span> <span class="kid-name">Tai Kamiya</span></span>
+        </button></li>
+        <li><button type="button" class="partner-btn crest-friendship" data-partner="partner-matt" aria-pressed="false" aria-controls="partner-matt">
+          <img src="images/digimon/gabumon.png" alt="">
+          <span class="partner-text"><span class="digimon-name">Gabumon</span> <span class="kid-name">Matt Ishida</span></span>
+        </button></li>
+        <li><button type="button" class="partner-btn crest-love" data-partner="partner-sora" aria-pressed="false" aria-controls="partner-sora">
+          <img src="images/digimon/biyomon.png" alt="">
+          <span class="partner-text"><span class="digimon-name">Biyomon</span> <span class="kid-name">Sora Takenouchi</span></span>
+        </button></li>
+        <li><button type="button" class="partner-btn crest-knowledge" data-partner="partner-izzy" aria-pressed="false" aria-controls="partner-izzy">
+          <img src="images/digimon/tentomon.png" alt="">
+          <span class="partner-text"><span class="digimon-name">Tentomon</span> <span class="kid-name">Izzy Izumi</span></span>
+        </button></li>
+        <li><button type="button" class="partner-btn crest-sincerity" data-partner="partner-mimi" aria-pressed="false" aria-controls="partner-mimi">
+          <img src="images/digimon/palmon.png" alt="">
+          <span class="partner-text"><span class="digimon-name">Palmon</span> <span class="kid-name">Mimi Tachikawa</span></span>
+        </button></li>
+        <li><button type="button" class="partner-btn crest-reliability" data-partner="partner-joe" aria-pressed="false" aria-controls="partner-joe">
+          <img src="images/digimon/gomamon.png" alt="">
+          <span class="partner-text"><span class="digimon-name">Gomamon</span> <span class="kid-name">Joe Kido</span></span>
+        </button></li>
+        <li><button type="button" class="partner-btn crest-hope" data-partner="partner-tk" aria-pressed="false" aria-controls="partner-tk">
+          <img src="images/digimon/patamon.png" alt="">
+          <span class="partner-text"><span class="digimon-name">Patamon</span> <span class="kid-name">T.K. Takaishi</span></span>
+        </button></li>
+        <li><button type="button" class="partner-btn crest-light" data-partner="partner-kari" aria-pressed="false" aria-controls="partner-kari">
+          <img src="images/digimon/salamon.png" alt="">
+          <span class="partner-text"><span class="digimon-name">Gatomon</span> <span class="kid-name">Kari Kamiya</span></span>
+        </button></li>
+      </ul>
+    </nav>
+
+    <div class="partner-grid">
+    <section class="partner crest-courage" id="partner-tai" data-current="agumon">
+      <div class="partner-head">
+        <img class="kid-img" src="images/kids/tai.png" alt="Tai Kamiya with his goggles">
+        <div class="kid-text">
+          <p class="crest-word">Courage</p>
+          <h2>Tai Kamiya <span class="amp">&amp;</span> Agumon</h2>
+          <p class="kid-facts">Age 11 &middot; 5th grade</p>
+          <p class="kid-bio">The bold leader of the group. He always rushes in first, and learns that real courage also means knowing when to hold back.</p>
+        </div>
+      </div>
+      <ol class="evo-line">
+        <li id="koromon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-koromon" data-form="koromon" data-partner="partner-tai" aria-pressed="false" aria-controls="profile-koromon">
+            <img src="images/digimon/koromon.png" alt="">
+            <span class="form-name">Koromon</span>
+            <span class="form-level">In-Training</span>
+          </button>
+        </li>
+        <li id="agumon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-agumon" data-form="agumon" data-partner="partner-tai" aria-pressed="true" aria-controls="profile-agumon">
+            <img src="images/digimon/agumon.png" alt="">
+            <span class="form-name">Agumon</span>
+            <span class="form-level">Rookie</span>
+          </button>
+        </li>
+        <li id="greymon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-greymon" data-form="greymon" data-partner="partner-tai" aria-pressed="false" aria-controls="profile-greymon">
+            <img src="images/digimon/greymon.png" alt="">
+            <span class="form-name">Greymon</span>
+            <span class="form-level">Champion</span>
+          </button>
+        </li>
+        <li id="skullgreymon" class="evo-step dark-evo">
+          <button type="button" class="form-btn" id="btn-skullgreymon" data-form="skullgreymon" data-partner="partner-tai" aria-pressed="false" aria-controls="profile-skullgreymon">
+            <img src="images/digimon/skullgreymon.png" alt="">
+            <span class="form-name">SkullGreymon</span>
+            <span class="form-level">Ultimate</span><span class="evo-tag">Dark Digivolution</span>
+          </button>
+        </li>
+        <li id="metalgreymon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-metalgreymon" data-form="metalgreymon" data-partner="partner-tai" aria-pressed="false" aria-controls="profile-metalgreymon">
+            <img src="images/digimon/metalgreymon.png" alt="">
+            <span class="form-name">MetalGreymon</span>
+            <span class="form-level">Ultimate</span>
+          </button>
+        </li>
+        <li id="wargreymon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-wargreymon" data-form="wargreymon" data-partner="partner-tai" aria-pressed="false" aria-controls="profile-wargreymon">
+            <img src="images/digimon/wargreymon.png" alt="">
+            <span class="form-name">WarGreymon</span>
+            <span class="form-level">Mega</span>
+          </button>
+        </li>
+      </ol>
+      <article class="profile" id="profile-koromon">
+        <img src="images/digimon/koromon.png" alt="Official artwork of Koromon">
+        <div class="profile-text">
+          <h3>Koromon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>In-Training</dd>
+            <dt>Attribute</dt><dd>None</dd>
+            <dt>Type</dt><dd>Lesser</dd>
+            <dt>Signature move</dt><dd>Foam</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 1</span> Tai&#x27;s partner when the kids first land in the Digital World. Agumon often shrinks back to Koromon after a big battle.</p>
+        </div>
+      </article>
+      <article class="profile profile-default" id="profile-agumon">
+        <img src="images/digimon/agumon.png" alt="Official artwork of Agumon">
+        <div class="profile-text">
+          <h3>Agumon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Rookie</dd>
+            <dt>Attribute</dt><dd>Vaccine</dd>
+            <dt>Type</dt><dd>Reptile</dd>
+            <dt>Signature move</dt><dd>Pepper Breath</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 1</span> Digivolves for the first time to protect Tai from Kuwagamon.</p>
+        </div>
+      </article>
+      <article class="profile" id="profile-greymon">
+        <img src="images/digimon/greymon.png" alt="Official artwork of Greymon">
+        <div class="profile-text">
+          <h3>Greymon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Champion</dd>
+            <dt>Attribute</dt><dd>Vaccine</dd>
+            <dt>Type</dt><dd>Dinosaur</dd>
+            <dt>Signature move</dt><dd>Mega Flame</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 2</span> The first Champion Digivolution of the series: Greymon throws Shellmon into the sea to save Tai.</p>
+          <p><a class="story-link" href="timeline.html#to-guide-greymon">Meet Greymon on the Adventure</a></p>
+        </div>
+      </article>
+      <article class="profile" id="profile-skullgreymon">
+        <img src="images/digimon/skullgreymon.png" alt="Official artwork of SkullGreymon">
+        <div class="profile-text">
+          <h3>SkullGreymon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Ultimate</dd>
+            <dt>Attribute</dt><dd>Virus</dd>
+            <dt>Type</dt><dd>Undead</dd>
+            <dt>Signature move</dt><dd>Oblivion Bird</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 16</span> A Dark Digivolution. Tai pushes Greymon to fight before either of them is ready, and Greymon loses control.</p>
+          <p><a class="story-link" href="timeline.html#to-guide-skullgreymon">Meet SkullGreymon on the Adventure</a></p>
+        </div>
+      </article>
+      <article class="profile" id="profile-metalgreymon">
+        <img src="images/digimon/metalgreymon.png" alt="Official artwork of MetalGreymon">
+        <div class="profile-text">
+          <h3>MetalGreymon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Ultimate</dd>
+            <dt>Attribute</dt><dd>Vaccine</dd>
+            <dt>Type</dt><dd>Cyborg</dd>
+            <dt>Signature move</dt><dd>Trident Arm, Giga Destroyer, Giga Storm</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 20</span> Tai finds real courage while rescuing Sora, and Greymon finally reaches Ultimate to stop Etemon.</p>
+          <p><a class="story-link" href="timeline.html#to-guide-metalgreymon">Meet MetalGreymon on the Adventure</a></p>
+        </div>
+      </article>
+      <article class="profile" id="profile-wargreymon">
+        <img src="images/digimon/wargreymon.png" alt="Official artwork of WarGreymon">
+        <div class="profile-text">
+          <h3>WarGreymon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Mega</dd>
+            <dt>Attribute</dt><dd>Vaccine</dd>
+            <dt>Type</dt><dd>Dragon Man</dd>
+            <dt>Signature move</dt><dd>Terra Force, Great Tornado</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 38</span> Warp Digivolves together with MetalGarurumon after Tai and Matt trust the prophecy.</p>
+          <p><a class="story-link" href="timeline.html#to-guide-wargreymon">Meet WarGreymon on the Adventure</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="partner crest-friendship" id="partner-matt" data-current="gabumon">
+      <div class="partner-head">
+        <img class="kid-img" src="images/kids/matt.png" alt="Matt Ishida with his green shirt">
+        <div class="kid-text">
+          <p class="crest-word">Friendship</p>
+          <h2>Matt Ishida <span class="amp">&amp;</span> Gabumon</h2>
+          <p class="kid-facts">Age 11 &middot; 5th grade</p>
+          <p class="kid-bio">Cool and a bit of a loner, but fiercely protective of his little brother T.K.</p>
+        </div>
+      </div>
+      <ol class="evo-line">
+        <li id="tsunomon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-tsunomon" data-form="tsunomon" data-partner="partner-matt" aria-pressed="false" aria-controls="profile-tsunomon">
+            <img src="images/digimon/tsunomon.png" alt="">
+            <span class="form-name">Tsunomon</span>
+            <span class="form-level">In-Training</span>
+          </button>
+        </li>
+        <li id="gabumon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-gabumon" data-form="gabumon" data-partner="partner-matt" aria-pressed="true" aria-controls="profile-gabumon">
+            <img src="images/digimon/gabumon.png" alt="">
+            <span class="form-name">Gabumon</span>
+            <span class="form-level">Rookie</span>
+          </button>
+        </li>
+        <li id="garurumon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-garurumon" data-form="garurumon" data-partner="partner-matt" aria-pressed="false" aria-controls="profile-garurumon">
+            <img src="images/digimon/garurumon.png" alt="">
+            <span class="form-name">Garurumon</span>
+            <span class="form-level">Champion</span>
+          </button>
+        </li>
+        <li id="weregarurumon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-weregarurumon" data-form="weregarurumon" data-partner="partner-matt" aria-pressed="false" aria-controls="profile-weregarurumon">
+            <img src="images/digimon/weregarurumon.png" alt="">
+            <span class="form-name">WereGarurumon</span>
+            <span class="form-level">Ultimate</span>
+          </button>
+        </li>
+        <li id="metalgarurumon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-metalgarurumon" data-form="metalgarurumon" data-partner="partner-matt" aria-pressed="false" aria-controls="profile-metalgarurumon">
+            <img src="images/digimon/metalgarurumon.png" alt="">
+            <span class="form-name">MetalGarurumon</span>
+            <span class="form-level">Mega</span>
+          </button>
+        </li>
+      </ol>
+      <article class="profile" id="profile-tsunomon">
+        <img src="images/digimon/tsunomon.png" alt="Official artwork of Tsunomon">
+        <div class="profile-text">
+          <h3>Tsunomon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>In-Training</dd>
+            <dt>Attribute</dt><dd>None</dd>
+            <dt>Type</dt><dd>Lesser</dd>
+            <dt>Signature move</dt><dd>Acid Bubbles</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 1</span> Matt&#x27;s partner at summer camp, a small horned In-Training Digimon.</p>
+        </div>
+      </article>
+      <article class="profile profile-default" id="profile-gabumon">
+        <img src="images/digimon/gabumon.png" alt="Official artwork of Gabumon">
+        <div class="profile-text">
+          <h3>Gabumon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Rookie</dd>
+            <dt>Attribute</dt><dd>Data</dd>
+            <dt>Type</dt><dd>Reptile</dd>
+            <dt>Signature move</dt><dd>Blue Blaster</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 1</span> A shy Digimon who wears a Garurumon pelt and looks after Matt.</p>
+        </div>
+      </article>
+      <article class="profile" id="profile-garurumon">
+        <img src="images/digimon/garurumon.png" alt="Official artwork of Garurumon">
+        <div class="profile-text">
+          <h3>Garurumon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Champion</dd>
+            <dt>Attribute</dt><dd>Vaccine</dd>
+            <dt>Type</dt><dd>Beast</dd>
+            <dt>Signature move</dt><dd>Fox Fire</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 3</span> Rescues Matt from Seadramon in the middle of a lake.</p>
+          <p><a class="story-link" href="timeline.html#to-guide-garurumon">Meet Garurumon on the Adventure</a></p>
+        </div>
+      </article>
+      <article class="profile" id="profile-weregarurumon">
+        <img src="images/digimon/weregarurumon.png" alt="Official artwork of WereGarurumon">
+        <div class="profile-text">
+          <h3>WereGarurumon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Ultimate</dd>
+            <dt>Attribute</dt><dd>Vaccine</dd>
+            <dt>Type</dt><dd>Beast Man</dd>
+            <dt>Signature move</dt><dd>Wolf Claw</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 23</span> Appears when Matt finally sees Joe as a true friend at Digitamamon&#x27;s diner.</p>
+          <p><a class="story-link" href="timeline.html#to-guide-weregarurumon">Meet WereGarurumon on the Adventure</a></p>
+        </div>
+      </article>
+      <article class="profile" id="profile-metalgarurumon">
+        <img src="images/digimon/metalgarurumon.png" alt="Official artwork of MetalGarurumon">
+        <div class="profile-text">
+          <h3>MetalGarurumon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Mega</dd>
+            <dt>Attribute</dt><dd>Data</dd>
+            <dt>Type</dt><dd>Cyborg</dd>
+            <dt>Signature move</dt><dd>Freezing Breath, Garuru Tomahawk, Ice Wolf Claw</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 38</span> Warp Digivolves side by side with WarGreymon to face VenomMyotismon.</p>
+          <p><a class="story-link" href="timeline.html#to-guide-metalgarurumon">Meet MetalGarurumon on the Adventure</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="partner crest-love" id="partner-sora" data-current="biyomon">
+      <div class="partner-head">
+        <img class="kid-img" src="images/kids/sora.png" alt="Sora Takenouchi with her blue hat">
+        <div class="kid-text">
+          <p class="crest-word">Love</p>
+          <h2>Sora Takenouchi <span class="amp">&amp;</span> Biyomon</h2>
+          <p class="kid-facts">Age 11 &middot; 5th grade</p>
+          <p class="kid-bio">Caring and dependable. She looks after everyone, and slowly learns that she is loved too.</p>
+        </div>
+      </div>
+      <ol class="evo-line">
+        <li id="yokomon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-yokomon" data-form="yokomon" data-partner="partner-sora" aria-pressed="false" aria-controls="profile-yokomon">
+            <img src="images/digimon/yokomon.png" alt="">
+            <span class="form-name">Yokomon</span>
+            <span class="form-level">In-Training</span>
+          </button>
+        </li>
+        <li id="biyomon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-biyomon" data-form="biyomon" data-partner="partner-sora" aria-pressed="true" aria-controls="profile-biyomon">
+            <img src="images/digimon/biyomon.png" alt="">
+            <span class="form-name">Biyomon</span>
+            <span class="form-level">Rookie</span>
+          </button>
+        </li>
+        <li id="birdramon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-birdramon" data-form="birdramon" data-partner="partner-sora" aria-pressed="false" aria-controls="profile-birdramon">
+            <img src="images/digimon/birdramon.png" alt="">
+            <span class="form-name">Birdramon</span>
+            <span class="form-level">Champion</span>
+          </button>
+        </li>
+        <li id="garudamon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-garudamon" data-form="garudamon" data-partner="partner-sora" aria-pressed="false" aria-controls="profile-garudamon">
+            <img src="images/digimon/garudamon.png" alt="">
+            <span class="form-name">Garudamon</span>
+            <span class="form-level">Ultimate</span>
+          </button>
+        </li>
+      </ol>
+      <article class="profile" id="profile-yokomon">
+        <img src="images/digimon/yokomon.png" alt="Official artwork of Yokomon">
+        <div class="profile-text">
+          <h3>Yokomon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>In-Training</dd>
+            <dt>Attribute</dt><dd>None</dd>
+            <dt>Type</dt><dd>Bulb</dd>
+            <dt>Signature move</dt><dd>Soap Flower</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 1</span> Sora&#x27;s partner on day one, a flower-topped In-Training Digimon.</p>
+        </div>
+      </article>
+      <article class="profile profile-default" id="profile-biyomon">
+        <img src="images/digimon/biyomon.png" alt="Official artwork of Biyomon">
+        <div class="profile-text">
+          <h3>Biyomon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Rookie</dd>
+            <dt>Attribute</dt><dd>Vaccine</dd>
+            <dt>Type</dt><dd>Baby Bird</dd>
+            <dt>Signature move</dt><dd>Spiral Twister</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 1</span> A cheerful bird Digimon who sticks close to Sora.</p>
+        </div>
+      </article>
+      <article class="profile" id="profile-birdramon">
+        <img src="images/digimon/birdramon.png" alt="Official artwork of Birdramon">
+        <div class="profile-text">
+          <h3>Birdramon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Champion</dd>
+            <dt>Attribute</dt><dd>Vaccine</dd>
+            <dt>Type</dt><dd>Giant Bird</dd>
+            <dt>Signature move</dt><dd>Meteor Wing</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 4</span> Protects Sora and a Yokomon village and frees Meramon from a Black Gear.</p>
+          <p><a class="story-link" href="timeline.html#to-guide-birdramon">Meet Birdramon on the Adventure</a></p>
+        </div>
+      </article>
+      <article class="profile" id="profile-garudamon">
+        <img src="images/digimon/garudamon.png" alt="Official artwork of Garudamon">
+        <div class="profile-text">
+          <h3>Garudamon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Ultimate</dd>
+            <dt>Attribute</dt><dd>Vaccine</dd>
+            <dt>Type</dt><dd>Bird Man</dd>
+            <dt>Signature move</dt><dd>Shadow Wing</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 26</span> Sora understands how much her mother cares for her, and Birdramon rises to Ultimate against Myotismon.</p>
+          <p><a class="story-link" href="timeline.html#to-guide-garudamon">Meet Garudamon on the Adventure</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="partner crest-knowledge" id="partner-izzy" data-current="tentomon">
+      <div class="partner-head">
+        <img class="kid-img" src="images/kids/izzy.png" alt="Izzy Izumi with his orange shirt">
+        <div class="kid-text">
+          <p class="crest-word">Knowledge</p>
+          <h2>Izzy Izumi <span class="amp">&amp;</span> Tentomon</h2>
+          <p class="kid-facts">Age 10 &middot; 4th grade</p>
+          <p class="kid-bio">A computer whiz who never stops asking how the Digital World really works.</p>
+        </div>
+      </div>
+      <ol class="evo-line">
+        <li id="motimon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-motimon" data-form="motimon" data-partner="partner-izzy" aria-pressed="false" aria-controls="profile-motimon">
+            <img src="images/digimon/motimon.png" alt="">
+            <span class="form-name">Motimon</span>
+            <span class="form-level">In-Training</span>
+          </button>
+        </li>
+        <li id="tentomon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-tentomon" data-form="tentomon" data-partner="partner-izzy" aria-pressed="true" aria-controls="profile-tentomon">
+            <img src="images/digimon/tentomon.png" alt="">
+            <span class="form-name">Tentomon</span>
+            <span class="form-level">Rookie</span>
+          </button>
+        </li>
+        <li id="kabuterimon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-kabuterimon" data-form="kabuterimon" data-partner="partner-izzy" aria-pressed="false" aria-controls="profile-kabuterimon">
+            <img src="images/digimon/kabuterimon.png" alt="">
+            <span class="form-name">Kabuterimon</span>
+            <span class="form-level">Champion</span>
+          </button>
+        </li>
+        <li id="megakabuterimon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-megakabuterimon" data-form="megakabuterimon" data-partner="partner-izzy" aria-pressed="false" aria-controls="profile-megakabuterimon">
+            <img src="images/digimon/megakabuterimon.png" alt="">
+            <span class="form-name">MegaKabuterimon</span>
+            <span class="form-level">Ultimate</span>
+          </button>
+        </li>
+      </ol>
+      <article class="profile" id="profile-motimon">
+        <img src="images/digimon/motimon.png" alt="Official artwork of Motimon">
+        <div class="profile-text">
+          <h3>Motimon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>In-Training</dd>
+            <dt>Attribute</dt><dd>None</dd>
+            <dt>Type</dt><dd>Lesser</dd>
+            <dt>Signature move</dt><dd>Elastic Bubbles</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 1</span> Izzy&#x27;s partner when the adventure begins.</p>
+        </div>
+      </article>
+      <article class="profile profile-default" id="profile-tentomon">
+        <img src="images/digimon/tentomon.png" alt="Official artwork of Tentomon">
+        <div class="profile-text">
+          <h3>Tentomon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Rookie</dd>
+            <dt>Attribute</dt><dd>Vaccine</dd>
+            <dt>Type</dt><dd>Insectoid</dd>
+            <dt>Signature move</dt><dd>Super Shocker</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 1</span> A polite insect Digimon who shares Izzy&#x27;s curiosity.</p>
+        </div>
+      </article>
+      <article class="profile" id="profile-kabuterimon">
+        <img src="images/digimon/kabuterimon.png" alt="Official artwork of Kabuterimon">
+        <div class="profile-text">
+          <h3>Kabuterimon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Champion</dd>
+            <dt>Attribute</dt><dd>Vaccine</dd>
+            <dt>Type</dt><dd>Insectoid</dd>
+            <dt>Signature move</dt><dd>Electro Shocker</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 5</span> Izzy uses code from a strange factory to help Tentomon Digivolve against Andromon.</p>
+          <p><a class="story-link" href="timeline.html#to-guide-kabuterimon">Meet Kabuterimon on the Adventure</a></p>
+        </div>
+      </article>
+      <article class="profile" id="profile-megakabuterimon">
+        <img src="images/digimon/megakabuterimon.png" alt="Official artwork of MegaKabuterimon">
+        <div class="profile-text">
+          <h3>MegaKabuterimon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Ultimate</dd>
+            <dt>Attribute</dt><dd>Vaccine</dd>
+            <dt>Type</dt><dd>Insectoid</dd>
+            <dt>Signature move</dt><dd>Horn Buster</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 24</span> Izzy wins back his curiosity inside Vademon&#x27;s pocket dimension, unlocking the Ultimate form.</p>
+          <p><a class="story-link" href="timeline.html#to-guide-megakabuterimon">Meet MegaKabuterimon on the Adventure</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="partner crest-sincerity" id="partner-mimi" data-current="palmon">
+      <div class="partner-head">
+        <img class="kid-img" src="images/kids/mimi.png" alt="Mimi Tachikawa with her pink cowboy hat">
+        <div class="kid-text">
+          <p class="crest-word">Sincerity</p>
+          <h2>Mimi Tachikawa <span class="amp">&amp;</span> Palmon</h2>
+          <p class="kid-facts">Age 10 &middot; 4th grade</p>
+          <p class="kid-bio">Honest about how she feels, and the first to speak up when something is wrong.</p>
+        </div>
+      </div>
+      <ol class="evo-line">
+        <li id="tanemon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-tanemon" data-form="tanemon" data-partner="partner-mimi" aria-pressed="false" aria-controls="profile-tanemon">
+            <img src="images/digimon/tanemon.png" alt="">
+            <span class="form-name">Tanemon</span>
+            <span class="form-level">In-Training</span>
+          </button>
+        </li>
+        <li id="palmon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-palmon" data-form="palmon" data-partner="partner-mimi" aria-pressed="true" aria-controls="profile-palmon">
+            <img src="images/digimon/palmon.png" alt="">
+            <span class="form-name">Palmon</span>
+            <span class="form-level">Rookie</span>
+          </button>
+        </li>
+        <li id="togemon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-togemon" data-form="togemon" data-partner="partner-mimi" aria-pressed="false" aria-controls="profile-togemon">
+            <img src="images/digimon/togemon.png" alt="">
+            <span class="form-name">Togemon</span>
+            <span class="form-level">Champion</span>
+          </button>
+        </li>
+        <li id="lillymon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-lillymon" data-form="lillymon" data-partner="partner-mimi" aria-pressed="false" aria-controls="profile-lillymon">
+            <img src="images/digimon/lillymon.png" alt="">
+            <span class="form-name">Lillymon</span>
+            <span class="form-level">Ultimate</span>
+          </button>
+        </li>
+      </ol>
+      <article class="profile" id="profile-tanemon">
+        <img src="images/digimon/tanemon.png" alt="Official artwork of Tanemon">
+        <div class="profile-text">
+          <h3>Tanemon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>In-Training</dd>
+            <dt>Attribute</dt><dd>None</dd>
+            <dt>Type</dt><dd>Bulb</dd>
+            <dt>Signature move</dt><dd>Adhesive Bubble Blow</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 1</span> Mimi&#x27;s partner on day one, a small sprout-like Digimon.</p>
+        </div>
+      </article>
+      <article class="profile profile-default" id="profile-palmon">
+        <img src="images/digimon/palmon.png" alt="Official artwork of Palmon">
+        <div class="profile-text">
+          <h3>Palmon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Rookie</dd>
+            <dt>Attribute</dt><dd>Data</dd>
+            <dt>Type</dt><dd>Vegetation</dd>
+            <dt>Signature move</dt><dd>Poison Ivy</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 1</span> A plant Digimon with a flower on its head and vines for arms.</p>
+        </div>
+      </article>
+      <article class="profile" id="profile-togemon">
+        <img src="images/digimon/togemon.png" alt="Official artwork of Togemon">
+        <div class="profile-text">
+          <h3>Togemon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Champion</dd>
+            <dt>Attribute</dt><dd>Data</dd>
+            <dt>Type</dt><dd>Vegetation</dd>
+            <dt>Signature move</dt><dd>Needle Spray</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 6</span> Mimi stands up to Monzaemon in Toy Town, and Palmon becomes a giant cactus.</p>
+          <p><a class="story-link" href="timeline.html#to-guide-togemon">Meet Togemon on the Adventure</a></p>
+        </div>
+      </article>
+      <article class="profile" id="profile-lillymon">
+        <img src="images/digimon/lillymon.png" alt="Official artwork of Lillymon">
+        <div class="profile-text">
+          <h3>Lillymon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Ultimate</dd>
+            <dt>Attribute</dt><dd>Data</dd>
+            <dt>Type</dt><dd>Pixie</dd>
+            <dt>Signature move</dt><dd>Flower Cannon</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 35</span> Blossoms during Myotismon&#x27;s attack on Odaiba and calms DarkTyrannomon.</p>
+          <p><a class="story-link" href="timeline.html#to-guide-lillymon">Meet Lillymon on the Adventure</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="partner crest-reliability" id="partner-joe" data-current="gomamon">
+      <div class="partner-head">
+        <img class="kid-img" src="images/kids/joe.png" alt="Joe Kido with his glasses">
+        <div class="kid-text">
+          <p class="crest-word">Reliability</p>
+          <h2>Joe Kido <span class="amp">&amp;</span> Gomamon</h2>
+          <p class="kid-facts">Age 12 &middot; 6th grade</p>
+          <p class="kid-bio">The oldest of the group. He worries a lot, but always takes responsibility for the others.</p>
+        </div>
+      </div>
+      <ol class="evo-line">
+        <li id="bukamon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-bukamon" data-form="bukamon" data-partner="partner-joe" aria-pressed="false" aria-controls="profile-bukamon">
+            <img src="images/digimon/bukamon.png" alt="">
+            <span class="form-name">Bukamon</span>
+            <span class="form-level">In-Training</span>
+          </button>
+        </li>
+        <li id="gomamon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-gomamon" data-form="gomamon" data-partner="partner-joe" aria-pressed="true" aria-controls="profile-gomamon">
+            <img src="images/digimon/gomamon.png" alt="">
+            <span class="form-name">Gomamon</span>
+            <span class="form-level">Rookie</span>
+          </button>
+        </li>
+        <li id="ikkakumon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-ikkakumon" data-form="ikkakumon" data-partner="partner-joe" aria-pressed="false" aria-controls="profile-ikkakumon">
+            <img src="images/digimon/ikkakumon.png" alt="">
+            <span class="form-name">Ikkakumon</span>
+            <span class="form-level">Champion</span>
+          </button>
+        </li>
+        <li id="zudomon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-zudomon" data-form="zudomon" data-partner="partner-joe" aria-pressed="false" aria-controls="profile-zudomon">
+            <img src="images/digimon/zudomon.png" alt="">
+            <span class="form-name">Zudomon</span>
+            <span class="form-level">Ultimate</span>
+          </button>
+        </li>
+      </ol>
+      <article class="profile" id="profile-bukamon">
+        <img src="images/digimon/bukamon.png" alt="Official artwork of Bukamon">
+        <div class="profile-text">
+          <h3>Bukamon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>In-Training</dd>
+            <dt>Attribute</dt><dd>None</dd>
+            <dt>Type</dt><dd>Lesser</dd>
+            <dt>Signature move</dt><dd>Air Bubbles</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 1</span> Joe&#x27;s partner at summer camp, a tiny seal-like Digimon.</p>
+        </div>
+      </article>
+      <article class="profile profile-default" id="profile-gomamon">
+        <img src="images/digimon/gomamon.png" alt="Official artwork of Gomamon">
+        <div class="profile-text">
+          <h3>Gomamon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Rookie</dd>
+            <dt>Attribute</dt><dd>Vaccine</dd>
+            <dt>Type</dt><dd>Sea Beast</dd>
+            <dt>Signature move</dt><dd>Marching Fishes</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 1</span> A laid-back seal Digimon who can call schools of fish.</p>
+        </div>
+      </article>
+      <article class="profile" id="profile-ikkakumon">
+        <img src="images/digimon/ikkakumon.png" alt="Official artwork of Ikkakumon">
+        <div class="profile-text">
+          <h3>Ikkakumon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Champion</dd>
+            <dt>Attribute</dt><dd>Vaccine</dd>
+            <dt>Type</dt><dd>Sea Beast</dd>
+            <dt>Signature move</dt><dd>Harpoon Torpedo</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 7</span> Saves Joe from Unimon on Infinity Mountain.</p>
+          <p><a class="story-link" href="timeline.html#to-guide-ikkakumon">Meet Ikkakumon on the Adventure</a></p>
+        </div>
+      </article>
+      <article class="profile" id="profile-zudomon">
+        <img src="images/digimon/zudomon.png" alt="Official artwork of Zudomon">
+        <div class="profile-text">
+          <h3>Zudomon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Ultimate</dd>
+            <dt>Attribute</dt><dd>Vaccine</dd>
+            <dt>Type</dt><dd>Sea Beast</dd>
+            <dt>Signature move</dt><dd>Vulcan&#x27;s Hammer</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 36</span> Defeats MegaSeadramon in Odaiba Bay while Myotismon holds the city in fog.</p>
+          <p><a class="story-link" href="timeline.html#to-guide-zudomon">Meet Zudomon on the Adventure</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="partner crest-hope" id="partner-tk" data-current="patamon">
+      <div class="partner-head">
+        <img class="kid-img" src="images/kids/tk.png" alt="T.K. Takaishi with his green hat">
+        <div class="kid-text">
+          <p class="crest-word">Hope</p>
+          <h2>T.K. Takaishi <span class="amp">&amp;</span> Patamon</h2>
+          <p class="kid-facts">Age 8 &middot; 2nd grade</p>
+          <p class="kid-bio">Matt&#x27;s little brother and the youngest of the first seven. He never stops believing things will turn out right.</p>
+        </div>
+      </div>
+      <ol class="evo-line">
+        <li id="tokomon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-tokomon" data-form="tokomon" data-partner="partner-tk" aria-pressed="false" aria-controls="profile-tokomon">
+            <img src="images/digimon/tokomon.png" alt="">
+            <span class="form-name">Tokomon</span>
+            <span class="form-level">In-Training</span>
+          </button>
+        </li>
+        <li id="patamon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-patamon" data-form="patamon" data-partner="partner-tk" aria-pressed="true" aria-controls="profile-patamon">
+            <img src="images/digimon/patamon.png" alt="">
+            <span class="form-name">Patamon</span>
+            <span class="form-level">Rookie</span>
+          </button>
+        </li>
+        <li id="angemon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-angemon" data-form="angemon" data-partner="partner-tk" aria-pressed="false" aria-controls="profile-angemon">
+            <img src="images/digimon/angemon.png" alt="">
+            <span class="form-name">Angemon</span>
+            <span class="form-level">Champion</span>
+          </button>
+        </li>
+        <li id="magnaangemon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-magnaangemon" data-form="magnaangemon" data-partner="partner-tk" aria-pressed="false" aria-controls="profile-magnaangemon">
+            <img src="images/digimon/magnaangemon.png" alt="">
+            <span class="form-name">MagnaAngemon</span>
+            <span class="form-level">Ultimate</span>
+          </button>
+        </li>
+      </ol>
+      <article class="profile" id="profile-tokomon">
+        <img src="images/digimon/tokomon.png" alt="Official artwork of Tokomon">
+        <div class="profile-text">
+          <h3>Tokomon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>In-Training</dd>
+            <dt>Attribute</dt><dd>None</dd>
+            <dt>Type</dt><dd>Lesser</dd>
+            <dt>Signature move</dt><dd>Bite</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 1</span> T.K.&#x27;s partner on day one, and the form Patamon returns to after its rebirth.</p>
+        </div>
+      </article>
+      <article class="profile profile-default" id="profile-patamon">
+        <img src="images/digimon/patamon.png" alt="Official artwork of Patamon">
+        <div class="profile-text">
+          <h3>Patamon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Rookie</dd>
+            <dt>Attribute</dt><dd>Data</dd>
+            <dt>Type</dt><dd>Mammal</dd>
+            <dt>Signature move</dt><dd>Air Shot, Wing Slap</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 1</span> A small winged Digimon who flies using its big ears.</p>
+        </div>
+      </article>
+      <article class="profile" id="profile-angemon">
+        <img src="images/digimon/angemon.png" alt="Official artwork of Angemon">
+        <div class="profile-text">
+          <h3>Angemon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Champion</dd>
+            <dt>Attribute</dt><dd>Vaccine</dd>
+            <dt>Type</dt><dd>Angel</dd>
+            <dt>Signature move</dt><dd>Heaven&#x27;s Knuckle</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 13</span> Gives everything to defeat Devimon and turns back into a DigiEgg.</p>
+          <p><a class="story-link" href="timeline.html#to-guide-angemon">Meet Angemon on the Adventure</a></p>
+        </div>
+      </article>
+      <article class="profile" id="profile-magnaangemon">
+        <img src="images/digimon/magnaangemon.png" alt="Official artwork of MagnaAngemon">
+        <div class="profile-text">
+          <h3>MagnaAngemon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Ultimate</dd>
+            <dt>Attribute</dt><dd>Vaccine</dd>
+            <dt>Type</dt><dd>High Angel</dd>
+            <dt>Signature move</dt><dd>Heaven&#x27;s Gate</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 52</span> T.K. holds on to hope, and MagnaAngemon frees his friends from Piedmon.</p>
+          <p><a class="story-link" href="timeline.html#to-guide-magnaangemon">Meet MagnaAngemon on the Adventure</a></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="partner crest-light" id="partner-kari" data-current="salamon">
+      <div class="partner-head">
+        <img class="kid-img" src="images/kids/kari.png" alt="Kari Kamiya with her whistle">
+        <div class="kid-text">
+          <p class="crest-word">Light</p>
+          <h2>Kari Kamiya <span class="amp">&amp;</span> Gatomon</h2>
+          <p class="kid-facts">Age 8 &middot; 2nd grade</p>
+          <p class="kid-bio">Tai&#x27;s little sister and the eighth DigiDestined. Gentle and kind, she cares deeply about every Digimon.</p>
+        </div>
+      </div>
+      <ol class="evo-line">
+        <li id="nyaromon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-nyaromon" data-form="nyaromon" data-partner="partner-kari" aria-pressed="false" aria-controls="profile-nyaromon">
+            <img src="images/digimon/nyaromon.png" alt="">
+            <span class="form-name">Nyaromon</span>
+            <span class="form-level">In-Training</span>
+          </button>
+        </li>
+        <li id="salamon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-salamon" data-form="salamon" data-partner="partner-kari" aria-pressed="true" aria-controls="profile-salamon">
+            <img src="images/digimon/salamon.png" alt="">
+            <span class="form-name">Salamon</span>
+            <span class="form-level">Rookie</span>
+          </button>
+        </li>
+        <li id="gatomon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-gatomon" data-form="gatomon" data-partner="partner-kari" aria-pressed="false" aria-controls="profile-gatomon">
+            <img src="images/digimon/gatomon.png" alt="">
+            <span class="form-name">Gatomon</span>
+            <span class="form-level">Champion</span>
+          </button>
+        </li>
+        <li id="angewomon" class="evo-step">
+          <button type="button" class="form-btn" id="btn-angewomon" data-form="angewomon" data-partner="partner-kari" aria-pressed="false" aria-controls="profile-angewomon">
+            <img src="images/digimon/angewomon.png" alt="">
+            <span class="form-name">Angewomon</span>
+            <span class="form-level">Ultimate</span>
+          </button>
+        </li>
+      </ol>
+      <article class="profile" id="profile-nyaromon">
+        <img src="images/digimon/nyaromon.png" alt="Official artwork of Nyaromon">
+        <div class="profile-text">
+          <h3>Nyaromon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>In-Training</dd>
+            <dt>Attribute</dt><dd>None</dd>
+            <dt>Type</dt><dd>Lesser</dd>
+            <dt>Signature move</dt><dd>Fox Tail</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Myotismon arc</span> Part of Gatomon&#x27;s past: she spent this stage waiting for a partner she had never met.</p>
+        </div>
+      </article>
+      <article class="profile profile-default" id="profile-salamon">
+        <img src="images/digimon/salamon.png" alt="Official artwork of Salamon">
+        <div class="profile-text">
+          <h3>Salamon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Rookie</dd>
+            <dt>Attribute</dt><dd>Vaccine</dd>
+            <dt>Type</dt><dd>Mammal</dd>
+            <dt>Signature move</dt><dd>Puppy Howl</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Myotismon arc</span> Gatomon&#x27;s Rookie form in her past, before she met Myotismon.</p>
+        </div>
+      </article>
+      <article class="profile" id="profile-gatomon">
+        <img src="images/digimon/gatomon.png" alt="Official artwork of Gatomon">
+        <div class="profile-text">
+          <h3>Gatomon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Champion</dd>
+            <dt>Attribute</dt><dd>Vaccine</dd>
+            <dt>Type</dt><dd>Holy Beast</dd>
+            <dt>Signature move</dt><dd>Lightning Paw, Cat&#x27;s Eye</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 27</span> First appears as one of Myotismon&#x27;s servants, then learns she is Kari&#x27;s partner.</p>
+          <p><a class="story-link" href="timeline.html#to-guide-gatomon">Meet Gatomon on the Adventure</a></p>
+        </div>
+      </article>
+      <article class="profile" id="profile-angewomon">
+        <img src="images/digimon/angewomon.png" alt="Official artwork of Angewomon">
+        <div class="profile-text">
+          <h3>Angewomon</h3>
+          <dl class="stats">
+            <dt>Level</dt><dd>Ultimate</dd>
+            <dt>Attribute</dt><dd>Vaccine</dd>
+            <dt>Type</dt><dd>High Angel</dd>
+            <dt>Signature move</dt><dd>Celestial Arrow, Heaven&#x27;s Charm</dd>
+          </dl>
+          <p class="story-note"><span class="ep-badge">Ep. 37</span> After Wizardmon protects Kari, Gatomon Digivolves and defeats Myotismon.</p>
+          <p><a class="story-link" href="timeline.html#to-guide-angewomon">Meet Angewomon on the Adventure</a></p>
+        </div>
+      </article>
+    </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>SI 539 &middot; University of Michigan &middot; <span id="year">2026</span></p>
+    <p class="footer-joke">Signal received through the Digital Gate.</p>
+    <p>Digimon and all related characters &copy; Akiyoshi Hongo, Toei Animation and Bandai.</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
