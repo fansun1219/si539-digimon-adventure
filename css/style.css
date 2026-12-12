@@ -213,7 +213,11 @@ main {
   display: flex;
 }
 
+/* Source: https://developer.mozilla.org/en-US/docs/Web/CSS/z-index */
 .partner-card {
+  position: relative;
+  z-index: 0;
+  overflow: hidden;
   flex: 1;
   display: flex;
   flex-direction: column;
@@ -328,6 +332,9 @@ main {
 }
 
 .partner {
+  position: relative;
+  z-index: 0;
+  overflow: hidden;
   background-color: #0f1630;
   border: 1px solid #2a3766;
   border-top-width: 5px;
@@ -436,10 +443,6 @@ main {
   display: grid;
 }
 
-.profile img {
-  width: 260px;
-}
-
 .stats {
   display: grid;
   grid-template-columns: 1fr 2fr;
@@ -477,6 +480,7 @@ main {
 }
 
 /* Source: https://developer.mozilla.org/en-US/docs/Web/CSS/@keyframes */
+/* Source: https://developer.mozilla.org/en-US/docs/Web/CSS/opacity */
 /* Source: https://developer.mozilla.org/en-US/docs/Web/CSS/filter-function/brightness */
 @keyframes digivolve {
   0% {
@@ -494,6 +498,7 @@ main {
 }
 
 .profile img {
+  width: 260px;
   animation: digivolve 0.7s ease-out;
 }
 
@@ -782,24 +787,8 @@ a.crest-light { border-color: #ffb3d9; }
   color: #c9d3f0;
 }
 
-/* Source: https://developer.mozilla.org/en-US/docs/Web/CSS/position */
 /* Source: https://developer.mozilla.org/en-US/docs/Web/CSS/background-image */
 /* Source: https://developer.mozilla.org/en-US/docs/Web/CSS/pointer-events */
-
-.partner {
-  position: relative;
-  z-index: 0;
-  overflow: hidden;
-}
-
-/* Source: https://developer.mozilla.org/en-US/docs/Web/CSS/z-index */
-/* Source: https://developer.mozilla.org/en-US/docs/Web/CSS/overflow */
-.partner-card {
-  position: relative;
-  z-index: 0;
-  overflow: hidden;
-}
-
 .partner-card::after {
   content: "";
   position: absolute;
@@ -884,17 +873,12 @@ a.crest-light { border-color: #ffb3d9; }
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-    padding-top: 16px;
-    padding-bottom: 16px;
+    padding-left: 5%;
+    padding-right: 5%;
   }
 
   main {
     padding: 32px 5% 56px;
-  }
-
-  .site-header {
-    padding-left: 5%;
-    padding-right: 5%;
   }
 
   .path-grid {

@@ -4,8 +4,10 @@ if (yearSpan !== null) {
 }
 
 /* Source: https://developer.mozilla.org/en-US/docs/Web/API/Location/hash */
+/* Source: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/replace */
 const hashName = window.location.hash.replace("#", "");
 
+/* Source: https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Reference/Attributes/aria-pressed */
 /* Source: https://developer.mozilla.org/en-US/docs/Web/API/Element/getAttribute */
 /* Source: https://developer.mozilla.org/en-US/docs/Web/API/Element/setAttribute */
 function showForm(formName) {
@@ -62,6 +64,8 @@ if (hashName !== "") {
   const hashButton = document.getElementById("btn-" + hashName);
   const hashSection = document.getElementById(hashName);
   /* Source: https://developer.mozilla.org/en-US/docs/Web/API/Element/tagName */
+  /* Source: https://developer.mozilla.org/en-US/docs/Web/API/Window/load_event */
+  /* Source: https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/focus */
   if (hashButton !== null) {
     showPartner(hashButton.getAttribute("data-partner"));
     showForm(hashName);
