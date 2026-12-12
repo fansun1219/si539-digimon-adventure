@@ -118,7 +118,6 @@ strong {
   border-bottom-color: #4fd8ff;
 }
 
-/* Source: https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors */
 .main-nav a[aria-current="page"] {
   color: #4fd8ff;
   border-bottom-color: #4fd8ff;
@@ -213,7 +212,6 @@ main {
   display: flex;
 }
 
-/* Source: https://developer.mozilla.org/en-US/docs/Web/CSS/z-index */
 .partner-card {
   position: relative;
   z-index: 0;
@@ -403,7 +401,6 @@ main {
   color: #a9b6d8;
 }
 
-/* Source: https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors */
 .form-btn[aria-pressed="true"] {
   background-color: #1d2d5c;
   border-color: #4fd8ff;
@@ -604,7 +601,6 @@ main {
   border: 3px solid #4fd8ff;
 }
 
-/* Source: https://developer.mozilla.org/en-US/docs/Web/CSS/white-space */
 .ep-num {
   white-space: nowrap;
   font-family: 'Orbitron', Arial, sans-serif;
@@ -787,7 +783,6 @@ a.crest-light { border-color: #ffb3d9; }
   color: #c9d3f0;
 }
 
-/* Source: https://developer.mozilla.org/en-US/docs/Web/CSS/background-image */
 /* Source: https://developer.mozilla.org/en-US/docs/Web/CSS/pointer-events */
 .partner-card::after {
   content: "";
@@ -955,7 +950,6 @@ a.crest-light { border-color: #ffb3d9; }
 }
 
 @media screen and (min-width: 1024px) {
-  /* Source: https://developer.mozilla.org/en-US/docs/Web/CSS/background-size */
   .paths {
     position: relative;
     z-index: 1;
